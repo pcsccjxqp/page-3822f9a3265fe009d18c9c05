@@ -1,0 +1,122 @@
+{
+  "version": 2,
+  "template_version": "d39ce472eeb3cc3f10e7",
+  "page_size": 20,
+  "site_id": "f326531607565a075bdb0d38",
+  "owner": "pcsccjxqp",
+  "repo": "page-3822f9a3265fe009d18c9c05",
+  "title": "猫熊",
+  "mode": "repo",
+  "articles": [
+    {
+      "id": "3822f9a3265fe009d18c9c05",
+      "a": "猫熊",
+      "b": "2027官方最新地址导航",
+      "entity": "猫熊",
+      "brand": "猫熊",
+      "separator": "|",
+      "path": "index.html",
+      "hash": "ba6b97c2f34992b7db532ef4e40fd43a8b35a92d28f259ae2f0e5fb2c89795d8",
+      "content": {
+        "primary_entity": "猫熊",
+        "keyword1": "猫熊",
+        "keyword2": "2027官方最新地址导航",
+        "content": {
+          "AI_CLIENTS_INTRO": "按设备系统选择对应客户端，订阅导入后即可连接。",
+          "AI_CLIENTS_TITLE": "多设备客户端选择",
+          "AI_CLOSING_TEXT": "根据流量与设备数选定套餐，导入订阅后开始使用。",
+          "AI_CLOSING_TITLE": "接入猫熊，按需选配套餐",
+          "AI_DESCRIPTION": "，围绕设备选择、订阅配置与套餐差异展开，帮助不同用量用户找到合适档位。基础版适合单人或少量设备，旗舰版兼顾流媒体与游戏加速，团队版覆盖多设备与企业路由需求。",
+          "AI_FEATURES_INTRO": "从流量、设备与线路三个角度快速了解猫熊的服务结构。",
+          "AI_FEATURES_TITLE": "套餐与设备核心特点",
+          "AI_FEATURE_TEXT_1": "基础版每月 100GB、支持 3 台设备；旗舰版每月 300GB、支持 5 台设备；团队版每月 1000GB、支持 20 台设备。",
+          "AI_FEATURE_TEXT_2": "选择客户端时按实际使用系统安装对应程序，订阅链接导入后即可同步节点配置。",
+          "AI_FEATURE_TEXT_3": "月付按月计费，年付方案折算更省，按年付仅需对应套餐价格的十个月左右。",
+          "AI_FEATURE_TITLE_1": "流量设备分档",
+          "AI_FEATURE_TITLE_2": "客户端适配",
+          "AI_FEATURE_TITLE_3": "计费周期灵活",
+          "AI_GUIDE_INTRO": "三步完成从选套餐到订阅使用的准备。",
+          "AI_GUIDE_TITLE": "使用步骤",
+          "AI_HERO_INTRO": "猫熊提供多档海外加速套餐，覆盖基础浏览、流媒体与游戏加速场景，按设备数量和流量需求选择版本后，导入订阅即可在常用客户端上使用。",
+          "AI_HERO_SUBTITLE": "多档套餐，按设备选择",
+          "AI_HIGHLIGHT_1": "基础版 3 台设备 100GB 流量",
+          "AI_HIGHLIGHT_2": "旗舰版 IPLC 专线游戏加速",
+          "AI_HIGHLIGHT_3": "团队版 20 台设备高带宽节点",
+          "AI_PLANS_INTRO": "对比三档套餐的流量、设备数与专线权益，按使用强度选型。",
+          "AI_PLANS_TITLE": "套餐对比",
+          "AI_STEP_TEXT_1": "根据日常流量与在线设备数量，在基础版、旗舰版和团队版中确定档位。",
+          "AI_STEP_TEXT_2": "查看所选套餐的设备数量上限与线路类型，确认是否满足流媒体或游戏需求。",
+          "AI_STEP_TEXT_3": "依据对应客户端文档导入订阅，完成节点同步后开始连接使用。",
+          "AI_STEP_TITLE_1": "选择套餐",
+          "AI_STEP_TITLE_2": "核对适配要求",
+          "AI_STEP_TITLE_3": "配置订阅",
+          "AI_VISUAL_TITLE": "猫熊海外加速套餐",
+          "AI_FAQ_TITLE": "常见问题",
+          "AI_FAQ_INTRO": "订阅导入、设备限制与付费周期。",
+          "AI_FAQ_QUESTION_1": "猫熊套餐可以中途更换吗？",
+          "AI_FAQ_ANSWER_1": "可在订阅周期结束后选择新套餐，具体升级或变更方式请查看客户端内说明或联系支持。",
+          "AI_FAQ_QUESTION_2": "不同设备如何导入订阅？",
+          "AI_FAQ_ANSWER_2": "各客户端导入方式略有差异，可参照对应设备的使用文档操作，通常通过订阅链接或配置信息完成。",
+          "AI_FAQ_QUESTION_3": "设备数量超出套餐限制会怎样？",
+          "AI_FAQ_ANSWER_3": "同时在线设备数超过所选套餐上限时，可能影响新增设备连接，建议按实际需求选择合适档位。",
+          "AI_FAQ_QUESTION_4": "年付和月付有什么区别？",
+          "AI_FAQ_ANSWER_4": "年付相比月付单价更低，例如基础版月付15元，年付150元；具体权益以所选套餐内容为准。",
+          "AI_FAQ_QUESTION_5": "旗舰版和团队版线路有什么不同？",
+          "AI_FAQ_ANSWER_5": "旗舰版含IPLC专线并优化游戏，团队版提供VIP高带宽节点与企业定制路由，按使用场景选择。"
+        },
+        "plans": [
+          {
+            "name": "基础版",
+            "price": "¥15/月",
+            "annual_price": "按年付仅需 ¥150/年",
+            "features": [
+              "每月 100GB 极速流量",
+              "支持 3 台设备同时在线",
+              "解锁基础流媒体",
+              "普通线路节点池"
+            ]
+          },
+          {
+            "name": "旗舰版",
+            "price": "¥35/月",
+            "annual_price": "按年付仅需 ¥350/年",
+            "featured": true,
+            "features": [
+              "每月 300GB 极速流量",
+              "支持 5 台设备同时在线",
+              "全节点原生流媒体解锁",
+              "IPLC 专线游戏加速优化",
+              "7x24 优先工单支持"
+            ]
+          },
+          {
+            "name": "团队版",
+            "price": "¥85/月",
+            "annual_price": "按年付仅需 ¥850/年",
+            "features": [
+              "每月 1000GB 极速流量",
+              "支持 20 台设备同时在线",
+              "VIP 专属高带宽节点",
+              "支持企业定制路由",
+              "专属客户经理服务"
+            ]
+          }
+        ],
+        "clients": []
+      }
+    }
+  ],
+  "domain": {
+    "apex": "ezw88.cn",
+    "host": "ezw88.cn"
+  },
+  "file_hashes": {
+    "index.html": "5e4a1349927aeb38be1e7c941b5c38d94e7de884bda6cb0564533340613d16e5",
+    "sitemap.xml": "b9608f97e7fd2540969e7c07397ec06a18f7553fbb14f4de40e3b6c79eab2169",
+    ".nojekyll": "12ae32cb1ec02d01eda3581b127c1fee3b0dc53572ed6baf239721a03d82e126",
+    "CNAME": "334f65d38a1adb19817814419ad2057394f500369d08ea01a901ce0915c5135c",
+    "robots.txt": "17b18d38d93ea5b897f094e904a3ad24713a686ac12d09d046402a2a779e423f",
+    "e43fc4921a6e9351fc35ffa3f7382c5d.txt": "a9d6721c4323b1c206066cb8558aa03a0a2fd0f839db4035384cb3236cc87619"
+  },
+  "revision": "b7608a90c283ed3a66b8bd7deb31b41a5b61969808c4e36205f2abf9cd81ceb2"
+}
